@@ -71,7 +71,7 @@ if __name__ == '__main__':
             'bottle',
             'humanfriendly',
             'networkx<2.8',
-            'thrift==0.16.0',
+            'thrift==0.24.0',
             'redis>=2.10.0',
             'pycountry>=17.9.23',
             'requests',
